@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local.pomodoro",
+  "name": "Pomodoro",
+  "version": "1.0.0",
+  "author": "omarchy-plugins",
+  "description": "Pomodoro focus timer with work and break sessions",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Pomodoro",
+    "description": "Focus/break countdown; left = panel, right = start/pause, middle = reset",
+    "category": "Time",
+    "allowMultiple": false
+  }
+}

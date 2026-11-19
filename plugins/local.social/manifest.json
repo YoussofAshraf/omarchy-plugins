@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local.social",
+  "name": "Social",
+  "version": "1.0.0",
+  "author": "omarchy-plugins",
+  "description": "Opens Facebook, Telegram Web, WhatsApp Web, X, Reddit and YouTube as browser windows",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Social",
+    "description": "Left = open all social sites, right = choose one to open",
+    "category": "Launchers",
+    "allowMultiple": false
+  }
+}

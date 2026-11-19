@@ -1,0 +1,22 @@
+{
+  "phase.focus": "Focus",
+  "phase.short": "Short break",
+  "phase.long": "Long break",
+  "status.running": "Running",
+  "status.paused": "Paused",
+  "status.idle": "Ready",
+  "session.progress": "Session %1 of %2",
+  "completed": {
+    "one": "%1 focus session completed",
+    "other": "%1 focus sessions completed"
+  },
+  "action.start": "Start",
+  "action.pause": "Pause",
+  "action.resume": "Resume",
+  "action.reset": "Reset",
+  "action.skip": "Skip",
+  "tooltip": "Pomodoro: click for panel, right-click to start/pause, middle-click to reset",
+  "notify.title": "Pomodoro",
+  "notify.focusDone": "Focus session done. Time for a break.",
+  "notify.breakDone": "Break over. Back to focus."
+}

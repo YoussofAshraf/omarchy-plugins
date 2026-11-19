@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local.ai-tech",
+  "name": "AI & Tech",
+  "version": "1.0.0",
+  "author": "omarchy-plugins",
+  "description": "Opens AI benchmark leaderboards and top tech news sites each in its own browser window",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "AI & Tech",
+    "description": "Click to open AI benchmarks and tech news each in its own browser window",
+    "category": "Launchers",
+    "allowMultiple": false
+  }
+}

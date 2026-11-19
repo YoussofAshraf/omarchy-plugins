@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "local.checklist",
+  "name": "Checklist",
+  "version": "1.0.0",
+  "author": "omarchy-plugins",
+  "description": "Task checklist with due times, reminders and delegation, plus prayer times with an Azan pop-up",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Checklist",
+    "description": "Tasks with due times and reminders; click to open",
+    "category": "Productivity",
+    "allowMultiple": false
+  }
+}
